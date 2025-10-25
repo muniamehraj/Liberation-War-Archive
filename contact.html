@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg sticky-top">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="index.html"><span>Liberation War Archive</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="nav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="documents.html">Documents</a></li>
+          <li class="nav-item"><a class="nav-link" href="interviews.html">Interviews</a></li>
+          <li class="nav-item"><a class="nav-link" href="photos.html">Photographs</a></li>
+          <li class="nav-item"><a class="nav-link active" href="contact.html">Contacts</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container py-5">
+    <h1 class="section-title h4">Contact us</h1>
+    <form class="mt-3">
+      <div class="row g-3">
+        <div class="col-md-6">
+          <label class="form-label" for="name">Your Name</label>
+          <input id="name" name="name" type="text" class="form-control" placeholder="Enter your name" required>
+        </div>
+        <div class="col-md-6">
+          <label class="form-label" for="email">Email</label>
+          <input id="email" name="email" type="email" class="form-control" placeholder="Enter your email" required>
+        </div>
+        <div class="col-12">
+          <label class="form-label" for="subject">Subject</label>
+          <input id="subject" name="subject" type="text" class="form-control" placeholder="Subject" required>
+        </div>
+        <div class="col-12">
+          <label class="form-label" for="message">Message</label>
+          <textarea id="message" name="message" rows="5" class="form-control" placeholder="Message here..." required></textarea>
+        </div>
+        <div class="col-12">
+          <label class="form-label" for="attachment">Attach a file</label>
+          <input id="attachment" name="attachment" type="file" class="form-control" accept=".pdf,.doc,.docx,.jpg,.jpeg,.png,.mp3">
+          <div class="form-text">You can upload a documents or photographs</div>
+        </div>
+        <div class="col-12 d-flex gap-2">
+          <button class="btn btn-brand" type="submit">Send</button>
+          <button class="btn btn-ghost" type="reset">Clear</button>
+        </div>
+      </div>
+    </form>
+
+    <h2 class="section-title h5 mt-5">Our location</h2>
+    <div class="round shadow-soft overflow-hidden" style="height:380px;background:#fff">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3651.204690844614!2d90.36710977417289!3d23.
+      775724287805833!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755b8f3f608843b%3A0xf2c71ff392721324!2sLiberation%20War%20Museum!5e0!3m2!1sen!2sbd!4v1700000000000!5m2!1sen!2sbd"
+        width="100%" height="100%" style="border:0" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </main>
+
+  <footer class="footer text-center py-3">
+    <p class="small mb-0">2025 Liberation_War_Archive</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
